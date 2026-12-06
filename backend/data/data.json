@@ -1,0 +1,41 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Carlos Mendoza (Admin)",
+      "correo": "admin@biblioteca.com",
+      "password": "admin123",
+      "rol": "admin"
+    },
+    {
+      "id": 2,
+      "nombre": "Ana Torres (Lector)",
+      "correo": "lector@biblioteca.com",
+      "password": "lector123",
+      "rol": "lector"
+    }
+  ],
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "categoria": "Ingenieria de Software",
+      "disponible": true
+    },
+    {
+      "id": 2,
+      "titulo": "Estructuras de Datos y Algoritmos",
+      "autor": "Mark Allen Weiss",
+      "categoria": "Programacion",
+      "disponible": true
+    },
+    {
+      "id": 3,
+      "titulo": "Redes de Computadoras",
+      "autor": "Andrew S. Tanenbaum",
+      "categoria": "Redes",
+      "disponible": false
+    }
+  ]
+}

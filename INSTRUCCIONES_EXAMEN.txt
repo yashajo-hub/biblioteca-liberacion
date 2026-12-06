@@ -1,0 +1,24 @@
+====================================================================
+EXAMEN DE LIBERACION - SISTEMA DE BIBLIOTECA (40 MINUTOS / 2 PTS)
+====================================================================
+
+REGLAS DE ENTREGA:
+- Coloque su Nombre Completo y R.U. en el encabezado de Navbar.jsx.
+- Suba el proyecto a un repo publico en GitHub: biblioteca-liberacion-<SU_RU>
+  con minimo 3 commits progresivos y sin carpeta node_modules.
+- Entregue <APELLIDO>_<RU>.zip + archivo REPO_GITHUB.txt con el enlace.
+
+REQUERIMIENTOS FUNCIONALES A COMPLETAR:
+1. Autenticacion y Roles (Backend + Frontend):
+   Implemente el inicio de sesion con JWT usando backend/data/data.json.
+   El rol 'admin' tiene acceso total; el rol 'lector' solo puede ver el
+   catalogo (sin formulario ni acciones de edicion o eliminacion).
+
+2. Gestion de Libros (CRUD completo):
+   Depure y complete el modulo de libros para que listar, registrar,
+   editar y eliminar funcionen correctamente y persistan en data.json.
+
+CUENTAS EN data.json:
+- Admin:  admin@biblioteca.com  /  admin123
+- Lector: lector@biblioteca.com /  lector123
+====================================================================
